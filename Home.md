@@ -10,13 +10,18 @@ Please use Youtube Hangouts on Air to run & record your meeting https://support.
 
 ## Meeting Notes
 
-### Project Kickoff Meeting, Google Hangout, 2017-09-03T01:00:00.000Z, 2 attendees
+### Project Kickoff Meeting
+
+Medium: Google Hangout
+Datetime: 2017-09-03T01:00:00.000Z
+Attendees: @jimthedev, @mattouille
+Recording URL: N/A (will record next time)
 
 #### Summary
  
 ##### Meta
 
- - @jimthedev, @mattouille attended. Meeting was not recorded due to being on regular hangouts (next one will be recorded). 
+ - Meeting was not recorded due to being on regular hangouts (next one will be recorded). 
  - 46 people currently in the Slack, decent interest so far, will have to overcome skepticism of FOSS.
  - Meeting was on a Saturday night, may need to talk about if that continues to be a good time.
  - Generally speaking we're going to be someone more opinionated in our implementations in key areas knowing that this is open source and people can always PR a plugin system.
